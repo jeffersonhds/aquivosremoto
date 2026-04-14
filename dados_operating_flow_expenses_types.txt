@@ -1,0 +1,10 @@
+13|Almoço|A
+1|Café|A
+41|Combustivel|A
+45|Diversos|A
+2|Hospedagem|A
+26|Janta|A
+47|lavagem de roupa |A
+46|Passagem|A
+4|Pedágio|A
+43|Transferência de valores  |A

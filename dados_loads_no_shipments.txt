@@ -1,0 +1,6 @@
+1|1401|3113|1593057600|NHE por falta de caminhão|Dia sem embarque adicionado com sucesso!||E|0
+2|1427|3264|1593230400|NHE falta de caminhão|Dia sem embarque adicionado com sucesso!||E|0
+3|1552|3264|1594094400|NHE falta de caminhão|Dia sem embarque adicionado com sucesso!||E|0
+4|1577|3183|1594267200|NHE falta de caminhão|Dia sem embarque adicionado com sucesso!||E|0
+5|1799|3776|1597636800|NHE por falta de caminhão|Dia sem embarque adicionado com sucesso!||E|0
+6|1878|4008|1598328000|NHE por falta de caminhão|Dia sem embarque adicionado com sucesso!||E|0

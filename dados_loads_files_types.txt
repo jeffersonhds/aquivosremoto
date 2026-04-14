@@ -1,0 +1,8 @@
+20|Cartão Repom|S|A
+21|Documentos do caminhão |S|A
+22|Documentos do caminhão |S|A
+8|Documentos Motorista|S|A
+7|Laudo de Classificação|S|A
+2|Nota Fiscal|S|A
+4|Ordem de Carregamento|S|A
+5|Ticket de Balança|S|A

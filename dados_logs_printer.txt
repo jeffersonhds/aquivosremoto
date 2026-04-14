@@ -1,0 +1,4 @@
+136|1603199062|false|Não foi possível conectar a impressora!|[Iniciando impressão, Não foi possível conectar a impressora!]|933.066.281-15|laudo|E
+137|1603199123|true|Impressao realizada com sucesso|[Iniciando impressão, Conectado a impressora, Impressao realizada com sucesso]|933.066.281-15|laudo|E
+138|1603199141|true|Impressao realizada com sucesso|[Iniciando impressão, Conectado a impressora, Impressao realizada com sucesso]|933.066.281-15|laudo|E
+139|1603200245|true|Impressao realizada com sucesso|[Iniciando impressão, Conectado a impressora, Impressao realizada com sucesso]|933.066.281-15|laudo|E

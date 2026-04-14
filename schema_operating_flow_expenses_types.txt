@@ -1,0 +1,1 @@
+CREATE TABLE operating_flow_expenses_types (oex_code INTEGER NOT NULL, oex_name VARCHAR NOT NULL, oex_status VARCHAR NOT NULL);

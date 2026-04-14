@@ -1,0 +1,11 @@
+1|50|167|C|4.6|1593144000|1|4|1.731||E|N|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_153820204943023781726.jpg|2|153420206577250181727||null
+2|663|167|C|5.5|1593748800|1|4|1.731|reembolso|E|A|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_181820207009289581221.jpg|4|18620203693844281222||null
+3|664|167|C|7.5|1594094400|1|4|1731||E|A|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_181320203268644281224.jpg|4|184520201046693081224||null
+4|694|167|C|4.9|1593835200|1|4|1.731|reembolso|E|A|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_2050202059828608873.jpg|58|2059202049066768874||null
+5|695|167|C|4.9|1594526400|1|4|1731|reembolso|E|A|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_2020202077078123875.jpg|57|2027202015179545877||null
+6||167|C|7.5|1594008000|1|4|1731|reembolso|A|P|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_2044202064047518877.jpg|0|2054202073933592878||
+7|697|167|C|7.5|1594008000|1|4|1731|reembolso|E|A|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_2044202083582421879.jpg|30|20352020499044668710||null
+8||167|C|7.5|1594353600|1|4|1731|reembolso|A|P|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_20502020374513808710.jpg|2|20312020152273068712||
+9||167|C|15.0|1597809600|8|1|3309|reembolso|A|P|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_20502020762217358717.jpg|0|2012020272503388719||
+10||167|C|25.0|1597809600|8|26|13.516.827-9|reembolso|A|P|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_20112020431965398720.jpg|0|20472020832693568722||
+11||167|C|27.0|1603080000|8|4|6793|reembolso|A|P|/data/user/0/br.com.joobs.graint/app_flutter/of_mov_2241202077138878101045.jpg|0|2233202069616744101047||

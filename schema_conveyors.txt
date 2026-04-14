@@ -1,0 +1,1 @@
+CREATE TABLE conveyors (conCode INTEGER NOT NULL, conName VARCHAR NOT NULL, con_contact VARCHAR NULL, con_contact_phone VARCHAR NULL, con_phone VARCHAR NULL, con_status VARCHAR NOT NULL);

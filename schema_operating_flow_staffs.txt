@@ -1,0 +1,1 @@
+CREATE TABLE operating_flow_staffs (sta_code INTEGER NOT NULL, ofs_ballance REAL NULL, ofs_credits REAL NULL, ofs_debits REAL NULL, osf_to_aprove REAL NULL, osf_last_update INTEGER NULL);

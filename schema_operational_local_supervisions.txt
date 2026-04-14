@@ -1,0 +1,1 @@
+CREATE TABLE operational_local_supervisions (olsCode INTEGER NOT NULL, olcCode INTEGER NOT NULL, olsName VARCHAR NOT NULL);

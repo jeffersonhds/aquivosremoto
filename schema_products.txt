@@ -1,0 +1,1 @@
+CREATE TABLE products (pro_code INTEGER NOT NULL, pro_name VARCHAR NOT NULL, pro_status VARCHAR NOT NULL, pro_allow_live_insects VARCHAR NOT NULL, pro_allow_dead_insects VARCHAR NOT NULL, pro_allow_strange_smell VARCHAR NOT NULL, pro_allow_toxic_seeds VARCHAR NOT NULL);

@@ -1,0 +1,4 @@
+5|Caroço de Algodão |A|N|S|S|N
+3|Milho|A|N|S|S|N
+2|Soja|A|N|S|S|N
+4|Trigo|A|N|S|S|N

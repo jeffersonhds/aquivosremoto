@@ -1,0 +1,4 @@
+9|Comprovante de transferência de valores|A
+1|Cupom Fiscal|A
+2|Nota Fiscal|A
+8|Recibo|A

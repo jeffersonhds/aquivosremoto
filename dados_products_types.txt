@@ -1,0 +1,10 @@
+4| Participante|A
+1|Convencional|A
+3|Declarado Intacta|A
+6|Intacta Negativo|A
+5|Intacta Positivo|A
+2|OGM|A
+11|RR|A
+9|RR1|A
+10|RR2|A
+8|Transgênico|A

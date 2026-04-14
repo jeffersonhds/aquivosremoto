@@ -1,0 +1,13 @@
+android_metadata                     operating_flow_doc_types           
+company_configs                      operating_flow_expenses_types      
+configs                              operating_flow_movements           
+conveyors                            operating_flow_staffs              
+loads                                operational_local_supervisions     
+loads_aflatoxins                     products                           
+loads_classification_items           products_classification_items      
+loads_files                          products_types                     
+loads_files_receiveds                service_order_pre_load_files       
+loads_files_types                    service_orders                     
+loads_no_shipments                   service_orders_classification_items
+logs_login                           users                              
+logs_printer                       
